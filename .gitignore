@@ -1,0 +1,26 @@
+# PyInstaller build artifacts & binaries
+build/
+dist/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Runtime user config & logs
+config.json
+manifest.json
+Logs/
+*.log
+*.tmp
+
+# Legacy reference files (not part of current runtime)
+legacy/
+
+# OS & editor files
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/
