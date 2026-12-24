@@ -15,8 +15,9 @@ Logs/
 *.log
 *.tmp
 
-# Legacy reference files (not part of current runtime)
+# Legacy reference files & local unit tests (not included in repo)
 legacy/
+tests/
 
 # OS & editor files
 Thumbs.db

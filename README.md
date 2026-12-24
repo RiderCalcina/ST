@@ -160,14 +160,12 @@ c:\xampp\htdocs\ST\
 ├── version.py               # Versión centralizada (v3.1.0)
 ├── version_info.txt         # Metadatos de Windows embebidos en el ejecutable
 ├── SoporteTecnico.spec      # Configuración de empaquetado con PyInstaller
-├── dist/SoporteTecnico.exe  # Ejecutable portátil compilado (--onefile)
 ├── lion.ico                 # Ícono corporativo de la aplicación
-├── tests/
-│   └── test_backup_manager.py  # Pruebas unitarias automatizadas
-└── legacy/
-    ├── scripts.txt             # Script PowerShell original de referencia
-    └── SoporteTecnicov2.1.au3  # Versión original en AutoIt (legado)
+├── README.md                # Documentación y guía de usuario
+└── .gitignore               # Exclusiones del repositorio
 ```
+
+> El ejecutable compilado (`dist\SoporteTecnico.exe`) se genera localmente con PyInstaller o se publica en la sección **Releases** de GitHub.
 
 ---
 
@@ -197,10 +195,10 @@ c:\xampp\htdocs\ST\
 
 ---
 
-## 🖥️ Cómo Ejecutar, Probar y Compilar
+## 🖥️ Cómo Ejecutar y Compilar
 
 ### 1. Ejecutar el ejecutable portátil:
-Abre directamente `dist\SoporteTecnico.exe`.
+Abre directamente `dist\SoporteTecnico.exe` (descargado desde Releases o compilado localmente).
 
 ### 2. Ejecutar desde código fuente (sin consola):
 ```powershell
@@ -212,12 +210,7 @@ pythonw SoporteTecnico.py
 python SoporteTecnico.py
 ```
 
-### 4. Ejecutar pruebas unitarias:
-```powershell
-python -m unittest discover -s tests -v
-```
-
-### 5. Recompilar el ejecutable (`.exe`):
+### 4. Recompilar el ejecutable (`.exe`):
 Si no tienes PyInstaller instalado:
 ```powershell
 python -m pip install pyinstaller
